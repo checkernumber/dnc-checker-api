@@ -1,0 +1,12 @@
+# CheckNumber DNC Checker
+
+- Product: https://checknumber.ai/products/dnc-checker
+- API reference: https://docs.checknumber.ai/dnc-checker
+- Task type: dnc
+- Coverage: United States, India and Vietnam. Unsupported countries cause task rejection.
+- Input: one phone number per line including country code.
+- CSV columns: number, activated
+- yes: listed on a Do Not Call list. Suppress marketing contact.
+- no: no listing reported. This does not establish consent.
+- Missing or failed results remain unresolved.
+- Results expire 60 days after task creation.
